@@ -1,0 +1,7 @@
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\obj\Debug\Course_work_Console.csproj.AssemblyReference.cache
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\obj\Debug\Course_work_Console.csproj.CoreCompileInputs.cache
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\bin\Debug\Course_work_Console.exe.config
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\bin\Debug\Course_work_Console.exe
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\bin\Debug\Course_work_Console.pdb
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\obj\Debug\Course_work_Console.exe
+C:\Users\Anton\source\repos\Course_work_Console\Course_work_Console\obj\Debug\Course_work_Console.pdb

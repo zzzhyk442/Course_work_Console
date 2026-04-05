@@ -1,0 +1,5 @@
+ID ПК|Модель|Виробник|Корпус|Об'єм RAM|Жорсткий диск|Кількість ядер процессора|Вартість|Наявність на складі
+1|Predator X|Acer|ATX|32|1000|8|45000|true
+2|Optiplex 7050|Dell|MiniTower|16|512|6|22000|true
+3|ThinkCentre M70|Lenovo|Tower|16|1000|8|27000|false
+4|Gaming Pro|MSI|ATX|32|2000|12|52000|true
